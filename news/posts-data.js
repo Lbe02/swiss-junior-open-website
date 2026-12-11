@@ -21,6 +21,21 @@
 
 const posts = [
   {
+    slug: "planung-2027",
+    title: "Planung 2027: Wir freuen uns aufs nächste Swiss Junior Open",
+    date: "2026-12-11",
+    tournament: "swiss-junior-open",
+    image: "../assets/img/news-planung-2027.jpg",
+    imageAlt: "Grafik «Planning 2027» im Swiss-Junior-Open-Look mit Luftbild der Sandplätze und des Clubhauses des TC Old Boys Basel",
+    excerpt:
+      "Planung 2027: Wir freuen uns schon jetzt aufs nächste Swiss Junior Open. Am Treffen der Schweizer Turnierdirektorinnen und Turnierdirektoren bei Swiss Tennis konnten wir tolle Einblicke gewinnen.",
+    body: [
+      "Planung 2027: Wir freuen uns schon jetzt aufs nächste Swiss Junior Open.",
+      "Am Treffen der Schweizer Turnierdirektorinnen und Turnierdirektoren bei Swiss Tennis konnten wir tolle Einblicke gewinnen. Wir nehmen viele Ideen mit nach Basel.",
+      "Mehr dazu in den nächsten Monaten.",
+    ],
+  },
+  {
     slug: "neue-website",
     title: "Das Swiss Junior Open hat eine neue Website",
     date: "2026-09-30",
