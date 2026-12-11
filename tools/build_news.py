@@ -5,6 +5,7 @@ Schreibt:
 - news/<slug>/index.html  eine eigene, von Google lesbare Seite pro Beitrag
 - news/index.html         das Raster zwischen den NEWS-GRID-Markern
 - sitemap.xml             die News-Einträge zwischen den NEWS-Markern
+- index.html              das News-Widget (neuster Beitrag) zwischen den NEWS-LATEST-Markern
 
 Aufruf im Repo-Ordner: python3 tools/build_news.py
 """
@@ -119,6 +120,19 @@ def article_page(p, shell):
     return page
 
 
+def latest_widget(posts):
+    # Kleiner Hinweis im Hero der Startseite, führt direkt zum neusten Beitrag
+    if not posts:
+        return ""
+    p = posts[0]
+    return f"""    <a class="news-pill" href="news/{p['slug']}/index.html">
+      <span class="news-pill-dot" aria-hidden="true"></span>
+      <span class="news-pill-label">News</span>
+      <span class="news-pill-title">{esc(p['title'])}</span>
+      <span class="news-pill-arrow" aria-hidden="true">&rarr;</span>
+    </a>"""
+
+
 def replace_between(text, start, end, content, where):
     pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.S)
     if not pattern.search(text):
@@ -169,6 +183,13 @@ def main():
         replace_between(sitemap, "<!-- NEWS:START -->", "<!-- NEWS:END -->", "\n".join(entries), "sitemap.xml"),
         encoding="utf-8",
     )
+    home_path = ROOT / "index.html"
+    home = home_path.read_text(encoding="utf-8")
+    home_path.write_text(
+        replace_between(home, "<!-- NEWS-LATEST:START -->", "<!-- NEWS-LATEST:END -->", latest_widget(posts), "index.html"),
+        encoding="utf-8",
+    )
+
     print(f"{len(posts)} Beiträge erzeugt: " + ", ".join(f"/news/{p['slug']}/" for p in posts))
 
 
