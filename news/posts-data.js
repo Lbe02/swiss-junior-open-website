@@ -21,6 +21,23 @@
 
 const posts = [
   {
+    slug: "neuer-partner-swica",
+    title: "SWICA ist neuer Partner des Swiss Junior Open 2027",
+    date: "2026-12-18",
+    tournament: "swiss-junior-open",
+    image: "../assets/img/news-neuer-partner-swica.jpg",
+    imageAlt: "Zuschauerinnen und Zuschauer auf der Terrasse des Clubhauses am Centre Court, mit den Logos von Swiss Junior Open, World Tennis und SWICA",
+    excerpt:
+      "Wir freuen uns riesig, SWICA als neuen Partner des Swiss Junior Open 2027 begrüssen zu dürfen. Gemeinsam bringen wir im kommenden Sommer etwas ganz Neues auf die Anlage des TC Old Boys Basel: den SWICA One Point Slam.",
+    body: [
+      "Wir freuen uns riesig, SWICA als neuen Partner des Swiss Junior Open 2027 begrüssen zu dürfen.",
+      "Gemeinsam bringen wir im kommenden Sommer etwas ganz Neues auf die Anlage des TC Old Boys Basel: den SWICA One Point Slam. Dann stehen nicht nur die Tennisstars von morgen auf dem Platz, sondern alle, die Lust auf Tennis haben. Ob Clubmitglied oder Tennisfan: Wer mitmacht, spielt während der Turnierwoche einen einzigen Punkt, zieht mit einem Sieg in die nächste Runde ein und kann es so bis ins Finale schaffen und tolle Preise gewinnen. Und das auf denselben Plätzen wie die internationalen Nachwuchstalente.",
+      "Genau das lieben wir am Tennis: Es verbindet. Mit dem SWICA One Point Slam wird unser Publikum selbst Teil des Turniers, und wir freuen uns schon jetzt auf viele spannende Ballwechsel abseits der grossen Matches.",
+      "Ein herzliches Dankeschön an SWICA Standort Basel und ganz besonders an Matthias Nicolas Blättler und Thomas Erbacher für das Vertrauen und die Unterstützung.",
+      "Mehr auf swissjunioropen.tennis",
+    ],
+  },
+  {
     slug: "planung-2027",
     title: "Planung 2027: Wir freuen uns aufs nächste Swiss Junior Open",
     date: "2026-12-11",
